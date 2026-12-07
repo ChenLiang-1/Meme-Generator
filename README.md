@@ -31,6 +31,7 @@ export FLASK\_APP=app.py
 flask run --host 0.0.0.0 --port 3000 --reload
 
 Quote Engine Module
+
 This module parses quotes from different file formats into quote bodies and authors. The parsable formats include CSV, DOCX, TXT, PDF. Dependencies: pandas (CSV), python-docx (DOCX), subprocess and poppler-utils (PDF). Usage example:
 
 from QuoteEngine.Ingestor import Ingestor
