@@ -23,8 +23,11 @@ Optional arguments:
 --author Required when custom quote body is provided
 
 Web Interface
+
 Run from the terminal:
+
 export FLASK\_APP=app.py
+
 flask run --host 0.0.0.0 --port 3000 --reload
 
 Quote Engine Module
