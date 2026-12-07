@@ -1,4 +1,4 @@
-Motivational Meme Generator
+## Motivational Meme Generator
 
 A command line and web tool to generate customized or pre-installed memes using images and quotes.
 
