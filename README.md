@@ -9,11 +9,17 @@ Setting up and installation for Linux system
 
 Usage
 Command-Line Interface (CLI)
+
 Run from the terminal:
+
 python3 meme.py --path "Your image folder" --body "Your quote body" --author "Your quote author"
+
 Optional arguments:
+
 --path If not provided, default image folder will be used
+
 --body If not provided, default quote body will be used
+
 --author Required when custom quote body is provided
 
 Web Interface
